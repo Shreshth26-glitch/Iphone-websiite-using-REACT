@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+
+.screen-max-width {
+    margin-inline-start: auto;
+    margin-inline-end: auto;
+    position: relative;
+    max-width: 1120px;
+}
+
+
+.btn {
+  @apply px-6 py-2 rounded-full text-white text-sm font-medium
+  transition-all duration-300;
+  background-color: #0071e3;
+}
+
+.btn:hover {
+  background-color: #0077ed;
+}
+
+.common-padding {
+  @apply sm:py-32 py-20 sm:px-10 px-5
+}
+
+.link {
+  @apply text-blue-700 hover:underline cursor-pointer flex items-center text-xl opacity-0 translate-y-20
+}
+
+.video-carousel_container {
+   @apply relative sm:w-[70vw] w-[88vw] md:h-[70vh] sm:h-[50vh] h-[35vh] overflow-hidden;
+}
+
+.flex-center {
+  @apply flex justify-center items-center;
+}
+
+.control-btn {
+  @apply ml-4 flex justify-center items-center bg-gray-300 rounded-full w-10 h-10 cursor-pointer;
+}
+
+.color-container {
+  @apply flex items-center justify-center px-4 py-4 rounded-full bg-gray-300 backdrop-blur;
+}
+
+.size-btn-container {
+  @apply flex items-center justify-center p-1 rounded-full bg-gray-300 backdrop-blur ml-3 gap-1;
+}
+
+.size-btn {
+  @apply w-10 h-10 text-sm flex justify-center items-center bg-white text-black rounded-full transition-all;
+}
+
+.section-heading {
+  @apply text-gray-600 lg:text-6xl md:text-5xl text-3xl lg:mb-0 mb-5 font-medium opacity-0 translate-y-20;
+}
+
+.feature-text {
+    @apply text-gray-600 max-w-md text-lg md:text-xl font-semibold opacity-0 translate-y-[100px];
+  }
+
+.feature-video-container {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+@media (min-width: 768px) {
+  .feature-video-container {
+    flex-direction: row;
+  }
+}
+
+.feature-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.feature-text-container {
+  display: flex;
+  margin-top: 40px;
+}
+
+.g_fadeIn {
+  @apply opacity-0 translate-y-[100px]
+}
+
+.g_grow {
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+.g_text {
+  opacity: 0;
+  transform: translateY(100px);
+}
+
+ .hiw-title {
+    @apply text-4xl md:text-7xl font-semibold text-center
+  }
+
+  .hiw-subtitle {
+    @apply text-gray-600 font-semibold text-xl md:text-2xl py-10 text-center
+  }
+
+  .hiw-video {
+    @apply absolute w-[95%] h-[90%] rounded-[56px] overflow-hidden
+  }
+
+  .hiw-text-container {
+    @apply flex md:flex-row flex-col justify-between items-start gap-24
+  }
+
+  .hiw-text {
+    @apply text-gray-600 text-xl font-normal md:font-semibold
+  }
+
+  .hiw-bigtext {
+    @apply text-white text-3xl md:text-5xl font-normal md:font-semibold my-2
+  }
